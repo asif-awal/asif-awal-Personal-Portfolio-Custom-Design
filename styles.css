@@ -1,0 +1,86 @@
+
+/* Navbar */
+.navbar {
+  justify-content: space-between;
+  display: flex;
+  align-items: center;
+  padding: 50px 40px;
+  background: #eaeaea;
+}
+
+
+
+
+
+
+
+
+/* logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+
+
+/* logo circle */
+
+.logo-circle {
+  
+  background: linear-gradient(135deg, #7b2ff7, #9b59ff);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+
+
+
+
+/* logo text */
+
+.logo-text {
+  font-size:50px;
+  font-weight:600;
+  color: #333;
+}
+
+
+
+
+
+/* links */
+.nav-links {
+  gap: 40px;
+  display: flex;
+}
+
+
+
+/* nav links */
+.nav-links a {
+  text-decoration: none;
+  color: #000000;
+  font-size: 20px;
+}
+
+
+
+/* Contact button */
+.contact-btn {
+  background: linear-gradient(135deg, #7b2ff7, #9b59ff);
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-size: 20px;
+  border-radius: 10px;
+  
+}
+
